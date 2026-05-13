@@ -1,0 +1,24 @@
+=== Coordinate Transforming Library === 
+
+Supported Transformations:
+1. Cartesian 2D Coordinates to Polar Coordinates
+2. Cartesian 3D Coordinates to Spheric Coordinates
+3. Polar Coordinates to Cartesian 2D Coordinates
+4. Spheric Coordinates to Cartesian 3D Coordinates
+
+Cartesian 2D Coordinates:
+- X (ex. 1.2, 1.5, -100.4)
+
+Cartesian 3D Coordinates:
+- X (ex. 0.5, 0.7, -1.2)
+- Y (ex. 1.2, 1.5, -100.4)
+- Z (ex. 12.5, 13.7, -15.6)
+
+Polar Coordinates:
+- R (r >= 0, ex. 5, 6, 2.5) - distance from point to origin
+- PHI (0 <= phi <= 2pi) - angle from the polar axis (usually the X-axis).
+
+Spheric Coordinates:
+- R (r >= 0) - distance from the origin (radius)
+- THETA (0 <= theta <= pi) - angle from the positive Z axis.
+- PHI (0 <= phi <= 2pi) - angle from the X-axis in the XY plane
